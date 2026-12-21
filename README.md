@@ -2,14 +2,25 @@
 
 Organiza documentos en perfiles reutilizables e imprime un lote en el orden que elijas. Cada perfil conserva las rutas de los originales, las copias y las páginas elegidas.
 
-**Windows x64 · Versión estable 1.2.6**  
-[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.2.6](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.2.6) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
+**Windows x64 · Versión estable 1.2.7**  
+[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.2.7](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.2.7) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
 
 **Si ya usas el gestor**, vuelve a abrirlo con internet. Después del logo, lee las novedades y pulsa **Actualizar ahora**. Si prefieres esperar, pulsa **Cerrar** y vuelve a **Configuración → Buscar actualizaciones** cuando quieras.
 
 **Primera instalación**. Extrae el ZIP completo en una carpeta local con permisos de escritura. Abre `GESTORPDF - ITALO Simple.exe` y conserva la carpeta `_internal` junto al ejecutable. Encontrarás más instrucciones en `Guia.txt`.
 
-## Novedades de la 1.2.6
+## Novedades de la 1.2.7
+
+| Cambio | Cómo usarlo |
+| --- | --- |
+| Impresión sin abrir la vista previa | Pulsa **Imprimir** una vez mientras se convierte Word o Excel. El gestor continuará cuando estén listos los documentos marcados. |
+| Barra inferior | Sigue la preparación o pulsa **Cancelar** para retirar la solicitud. La conversión puede continuar. |
+| Revisión en Office | Si se necesita autorización, pulsa **Revisar en Word** o **Revisar en Excel** y verifica el origen y el contenido antes de decidir. |
+| Cambios durante la espera | Si cambias de perfil o modificas las copias, las páginas o la selección antes del envío, revisa el lote y pulsa **Imprimir** de nuevo. |
+
+Para los documentos de Office, el punto ámbar puede indicar que la conversión sigue en curso o que hace falta una revisión. El verde indica que el documento está listo. Si aparece en rojo, pasa el puntero sobre el nombre para leer el motivo.
+
+## Versión anterior · 1.2.6
 
 | Cambio | Cómo usarlo |
 | --- | --- |
@@ -19,7 +30,7 @@ Organiza documentos en perfiles reutilizables e imprime un lote en el orden que 
 
 Se necesita Word o Excel de escritorio instalado y activado. Se verificaron la apertura y la cancelación en Vista protegida y la conversión de documentos locales. El paso de autorización y conversión posterior de archivos descargados se probó mediante simulación.
 
-## Versión anterior · 1.2.5
+## Versión 1.2.5
 
 | Cambio | Cómo aprovecharlo |
 | --- | --- |
@@ -60,6 +71,7 @@ Si mueves archivos entre unidades o Windows no conserva su identificador, puede 
 | Unión | Selección y **Unir** con clic derecho | Reúne un documento dividido siguiendo el orden de la lista. |
 | Documentos descargados | Revisión en Vista protegida con doble clic | Permite revisar la copia en Office antes de decidir si se procesa. |
 | Word y Excel | Conversión local con Microsoft Office instalado y activado | Combina documentos y planillas con PDF. Para PDF basta el gestor. |
+| Preparación de Office | Espera automática y cancelación en la barra inferior | Solicita la impresión sin abrir antes la vista previa. |
 | Impresión | Progreso integrado, cancelación e impresión directa opcional | Sigue el envío a la cola desde la aplicación. |
 | Papel | Formato automático o manual y ajuste al área imprimible | Adapta el contenido al formato indicado por la impresora. |
 | Contador | Total abreviado y detalle al pasar el puntero | Consulta una estimación de hojas enviadas a Windows. La impresora puede entregar una cantidad distinta. |
