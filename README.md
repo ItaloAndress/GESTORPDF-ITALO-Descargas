@@ -1,2 +1,51 @@
-# GESTORPDF-ITALO-Descargas
-Descargas oficiales de GESTORPDF - ITALO Simple para Windows x64. Abre Releases para descargar el ZIP.
+# GESTORPDF - ITALO TORRES
+
+Organiza documentos en perfiles reutilizables e imprime un lote en el orden que elijas. Cada perfil conserva las rutas de los originales, las copias y las páginas elegidas.
+
+**Windows x64 · Versión estable 1.2.4**  
+[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.2.4](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.2.4) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
+
+**Si ya usas el gestor**, vuelve a abrirlo con internet. Después del logo, lee las novedades y pulsa **Actualizar ahora**. Si prefieres esperar, pulsa **Cerrar** y vuelve a **Configuración → Buscar actualizaciones** cuando quieras.
+
+**Primera instalación**. Extrae el ZIP completo en una carpeta local con permisos de escritura. Abre `GESTORPDF - ITALO Simple.exe` y conserva la carpeta `_internal` junto al ejecutable. Encontrarás más instrucciones en `Guia.txt`.
+
+## Novedades de la 1.2.4
+
+| Cambio | Qué puedes hacer |
+| --- | --- |
+| Forzar actualización | En **Actualizar documentos**, agrega el archivo nuevo y marca cada perfil que quieras cambiar. Si falta el código o la revisión, pulsa **Forzar actualización**. También puedes elegir una revisión igual o anterior. |
+| Confirmación por perfil | Revisa la ruta actual y la propuesta antes de confirmar. Las coincidencias dudosas requieren selección manual. Los conflictos de código o tipo y los rangos incompatibles siguen bloqueados. |
+| Escritorio local | Si OneDrive redirige tu escritorio, puedes aceptar un acceso en el escritorio público local. Será visible para todas las cuentas del equipo y puede requerir permisos. |
+| Icono del escritorio | El gestor notifica la creación del acceso a Windows para que actualice el icono sin pulsar F5. |
+| Aviso de actualización | Consulta la lista de cambios antes de instalar la nueva versión. |
+
+## Mejoras acumuladas
+
+| Área | Mejora | Beneficio |
+| --- | --- | --- |
+| Carga | Selección múltiple y arrastre de archivos | Prepara un lote sin cargar carpetas enteras. |
+| Orden | Arrastre por nombre o número | Cambia la posición de un documento sin volver a agregarlo. |
+| Selección | Casilla general y marcas individuales | Incluye o excluye documentos sin quitarlos del perfil. |
+| Copias | Controles por documento y totales | Imprime distintas cantidades en un mismo lote. |
+| Páginas | Rangos como `1, 3-5` y validación | Imprime solo las páginas que necesitas. |
+| Perfiles | Panel lateral, clonación y cambio de nombre | Reutiliza una lista y modifica solo lo necesario. |
+| Listas | Importación, exportación y guardado automático opcional | Recupera listas anteriores y conserva el trabajo. |
+| Menú contextual | Envío de varios documentos a otro perfil | Evita buscar los mismos archivos de nuevo. |
+| Vista compacta | Filas pequeñas y ventana siempre visible opcional | Consulta más documentos mientras trabajas con otras ventanas. |
+| Vista previa | Doble clic individual y vista del lote con barra vertical | Revisa el orden, las páginas y las copias antes de imprimir. |
+| Unión | Selección y **Unir** con clic derecho | Reúne un documento dividido siguiendo el orden de la lista. |
+| Word y Excel | Conversión local con Microsoft Office instalado y activado | Combina documentos y planillas con PDF. Para PDF basta el gestor. |
+| Impresión | Progreso integrado, cancelación e impresión directa opcional | Sigue el envío a la cola desde la aplicación. |
+| Papel | Formato automático o manual y ajuste al área imprimible | Adapta el contenido al formato indicado por la impresora. |
+| Contador | Total abreviado y detalle al pasar el puntero | Consulta una estimación de hojas enviadas a Windows. La impresora puede entregar una cantidad distinta. |
+| Identificación | Nombres en mayúsculas y etiquetas personalizadas | Reconoce los documentos sin renombrar los archivos originales. |
+| Revisiones | Comparación local de códigos, títulos, tipos y versiones entre perfiles | Detecta posibles actualizaciones aunque cambie el formato del nombre. |
+| Alertas | Indicadores de color, comparación y opción de ignorar una versión | Revisa cada propuesta antes de aceptarla. |
+| Recuperación | Historial, respaldos de perfiles y deshacer | Revierte el último lote si los originales siguen disponibles y sin cambios. |
+| Actualizador | Versión al inicio, reintentos y comprobación de la firma del manifiesto y del ZIP mediante su huella | Verifica la descarga antes de sustituir la aplicación. |
+
+El reconocimiento de documentos es orientativo. Comprueba la versión vigente con la fuente original antes de forzar un cambio. Las copias de los perfiles conservan referencias a los archivos, por lo que debes guardar los originales.
+
+La consulta de actualizaciones no envía tus documentos ni perfiles a GitHub. La firma del manifiesto es independiente de la firma de ejecutables de Windows.
+
+Desarrollado por [Italo Andres Torres Rojas](https://www.linkedin.com/in/italotorresrojas/).
