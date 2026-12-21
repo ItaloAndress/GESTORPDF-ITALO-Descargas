@@ -2,14 +2,25 @@
 
 Organiza documentos en perfiles reutilizables e imprime un lote en el orden que elijas. Cada perfil conserva las rutas de los originales, las copias y las páginas elegidas.
 
-**Windows x64 · Versión estable 1.2.4**  
-[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.2.4](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.2.4) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
+**Windows x64 · Versión estable 1.2.5**  
+[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.2.5](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.2.5) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
 
 **Si ya usas el gestor**, vuelve a abrirlo con internet. Después del logo, lee las novedades y pulsa **Actualizar ahora**. Si prefieres esperar, pulsa **Cerrar** y vuelve a **Configuración → Buscar actualizaciones** cuando quieras.
 
 **Primera instalación**. Extrae el ZIP completo en una carpeta local con permisos de escritura. Abre `GESTORPDF - ITALO Simple.exe` y conserva la carpeta `_internal` junto al ejecutable. Encontrarás más instrucciones en `Guia.txt`.
 
-## Novedades de la 1.2.4
+## Novedades de la 1.2.5
+
+| Cambio | Cómo aprovecharlo |
+| --- | --- |
+| Recuperación automática de rutas | Abre el gestor con los archivos disponibles antes de renombrar una carpeta. Si la renombras dentro de la misma ubicación, el gestor busca los archivos por su identificador de Windows y conserva el orden, las copias y las páginas de cada perfil. |
+| Volver a vincular carpeta | Si la ruta sigue en rojo, haz clic derecho en un documento cuya carpeta falta. Elige la nueva carpeta y revisa la propuesta antes de confirmar. Se usan los mismos nombres y subcarpetas en todos los perfiles y se guarda un respaldo. |
+| Actualización rápida | Pulsa **F5** o haz clic derecho en un espacio vacío y elige **Actualizar** para revisar las rutas y los documentos. |
+| Usar propuesta como nueva | En **Actualizar documentos**, selecciona la fila y pulsa **Usar propuesta como nueva**. Quedarán marcados los perfiles con el mismo archivo original y la misma propuesta. Desmarca los que quieras excluir y confirma las rutas. |
+
+Si mueves archivos entre unidades o Windows no conserva su identificador, puede ser necesario volver a vincularlos manualmente.
+
+## Versión anterior · 1.2.4
 
 | Cambio | Qué puedes hacer |
 | --- | --- |
@@ -23,6 +34,9 @@ Organiza documentos en perfiles reutilizables e imprime un lote en el orden que 
 
 | Área | Mejora | Beneficio |
 | --- | --- | --- |
+| Rutas | Recuperación tras renombrar carpetas y vinculación manual | Repara referencias en varios perfiles sin volver a armar las listas. |
+| Revisión de archivos | F5 y menú contextual en espacios vacíos | Comprueba las rutas sin reiniciar el gestor. |
+| Reemplazo en varios perfiles | Selección por archivo original y propuesta | Elige dónde aplicar el cambio antes de confirmar. |
 | Carga | Selección múltiple y arrastre de archivos | Prepara un lote sin cargar carpetas enteras. |
 | Orden | Arrastre por nombre o número | Cambia la posición de un documento sin volver a agregarlo. |
 | Selección | Casilla general y marcas individuales | Incluye o excluye documentos sin quitarlos del perfil. |
