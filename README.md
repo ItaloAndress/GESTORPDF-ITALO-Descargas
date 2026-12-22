@@ -2,14 +2,24 @@
 
 Organiza documentos en perfiles reutilizables e imprime un lote en el orden que elijas. Cada perfil conserva las rutas de los originales, las copias y las páginas elegidas.
 
-**Windows x64 · Versión estable 1.2.7**  
-[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.2.7](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.2.7) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
+**Windows x64 · Versión estable 1.2.8**  
+[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.2.8](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.2.8) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
 
 **Si ya usas el gestor**, vuelve a abrirlo con internet. Después del logo, lee las novedades y pulsa **Actualizar ahora**. Si prefieres esperar, pulsa **Cerrar** y vuelve a **Configuración → Buscar actualizaciones** cuando quieras.
 
 **Primera instalación**. Extrae el ZIP completo en una carpeta local con permisos de escritura. Abre `GESTORPDF - ITALO Simple.exe` y conserva la carpeta `_internal` junto al ejecutable. Encontrarás más instrucciones en `Guia.txt`.
 
-## Novedades de la 1.2.7
+## Novedades de la 1.2.8
+
+| Cambio | Cómo usarlo |
+| --- | --- |
+| Unir dentro del perfil | Selecciona dos o más archivos o usa los marcados y elige **Unir** con el botón derecho. El gestor guarda el PDF en su carpeta local y sustituye las partes solo en el perfil activo. |
+| Nombre y orden | El PDF toma el nombre, la posición, las copias y la marca de impresión del primer documento según el orden visible. Se incorpora cada rango de páginas una sola vez. |
+| Deshacer y exportar | Usa **Ctrl+Z** para recuperar las partes o haz clic derecho sobre el resultado y elige **Guardar una copia** para compartirlo. |
+
+Los originales permanecen intactos. Si cambian las partes, vuelve a unirlas para incorporar los cambios.
+
+## Versión anterior · 1.2.7
 
 | Cambio | Cómo usarlo |
 | --- | --- |
@@ -20,7 +30,7 @@ Organiza documentos en perfiles reutilizables e imprime un lote en el orden que 
 
 Para los documentos de Office, el punto ámbar puede indicar que la conversión sigue en curso o que hace falta una revisión. El verde indica que el documento está listo. Si aparece en rojo, pasa el puntero sobre el nombre para leer el motivo.
 
-## Versión anterior · 1.2.6
+## Versión 1.2.6
 
 | Cambio | Cómo usarlo |
 | --- | --- |
@@ -68,7 +78,7 @@ Si mueves archivos entre unidades o Windows no conserva su identificador, puede 
 | Menú contextual | Envío de varios documentos a otro perfil | Evita buscar los mismos archivos de nuevo. |
 | Vista compacta | Filas pequeñas y ventana siempre visible opcional | Consulta más documentos mientras trabajas con otras ventanas. |
 | Vista previa | Doble clic individual y vista del lote con barra vertical | Revisa el orden, las páginas y las copias antes de imprimir. |
-| Unión | Selección y **Unir** con clic derecho | Reúne un documento dividido siguiendo el orden de la lista. |
+| Unión | PDF interno con el nombre del primer archivo y exportación opcional | Une las páginas en el orden visible sin elegir carpeta y conserva los originales. |
 | Documentos descargados | Revisión en Vista protegida con doble clic | Permite revisar la copia en Office antes de decidir si se procesa. |
 | Word y Excel | Conversión local con Microsoft Office instalado y activado | Combina documentos y planillas con PDF. Para PDF basta el gestor. |
 | Preparación de Office | Espera automática y cancelación en la barra inferior | Solicita la impresión sin abrir antes la vista previa. |
