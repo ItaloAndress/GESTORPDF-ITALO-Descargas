@@ -2,14 +2,24 @@
 
 Organiza documentos en perfiles reutilizables e imprime un lote en el orden que elijas. Cada perfil conserva las rutas de los originales, las copias y las páginas elegidas.
 
-**Windows x64 · Versión estable 1.2.8**  
-[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.2.8](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.2.8) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
+**Windows x64 · Versión estable 1.2.9**  
+[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.2.9](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.2.9) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
 
 **Si ya usas el gestor**, vuelve a abrirlo con internet. Después del logo, lee las novedades y pulsa **Actualizar ahora**. Si prefieres esperar, pulsa **Cerrar** y vuelve a **Configuración → Buscar actualizaciones** cuando quieras.
 
 **Primera instalación**. Extrae el ZIP completo en una carpeta local con permisos de escritura. Abre `GESTORPDF - ITALO Simple.exe` y conserva la carpeta `_internal` junto al ejecutable. Encontrarás más instrucciones en `Guia.txt`.
 
-## Novedades de la 1.2.8
+## Novedades de la 1.2.9
+
+| Cambio | Cómo usarlo |
+| --- | --- |
+| Editor opcional | En **Configuración → Herramientas avanzadas**, marca **Habilitar editor inteligente de PDF**. Está desactivado por defecto y recuerda tu preferencia. |
+| Selección de texto | Haz clic derecho sobre un PDF y elige **Editar PDF**. Selecciona el texto visible y escribe la corrección. El gestor verifica la fuente, el tamaño y el color. |
+| Guardado directo | **Aplicar y guardar** actualiza el mismo archivo en todos los perfiles que lo usan. Antes del primer cambio de cada sesión se guarda un respaldo local. **Deshacer** también guarda. |
+
+El editor funciona con texto digital horizontal compatible. No incluye OCR ni sustitución automática de fuentes. Bloquea la edición si detecta firmas o protección. Revisa el resultado antes de imprimir. Los respaldos quedan en `%LOCALAPPDATA%\GESTORPDF ITALO Personal\Respaldos`.
+
+## Versión anterior · 1.2.8
 
 | Cambio | Cómo usarlo |
 | --- | --- |
@@ -19,7 +29,7 @@ Organiza documentos en perfiles reutilizables e imprime un lote en el orden que 
 
 Los originales permanecen intactos. Si cambian las partes, vuelve a unirlas para incorporar los cambios.
 
-## Versión anterior · 1.2.7
+## Versión 1.2.7
 
 | Cambio | Cómo usarlo |
 | --- | --- |
@@ -65,6 +75,7 @@ Si mueves archivos entre unidades o Windows no conserva su identificador, puede 
 
 | Área | Mejora | Beneficio |
 | --- | --- | --- |
+| Edición | Editor opcional con respaldo local y Deshacer | Corrige texto compatible sin volver a cargar el PDF. |
 | Rutas | Recuperación tras renombrar carpetas y vinculación manual | Repara referencias en varios perfiles sin volver a armar las listas. |
 | Revisión de archivos | F5 y menú contextual en espacios vacíos | Comprueba las rutas sin reiniciar el gestor. |
 | Reemplazo en varios perfiles | Selección por archivo original y propuesta | Elige dónde aplicar el cambio antes de confirmar. |
