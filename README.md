@@ -2,14 +2,26 @@
 
 Organiza documentos en perfiles reutilizables e imprime un lote en el orden que elijas. Cada perfil conserva las rutas de los originales, las copias y las páginas elegidas.
 
-**Windows x64 · Versión estable 1.2.10**  
-[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.2.10](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.2.10) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
+**Windows x64 · Versión estable 1.2.11**  
+[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.2.11](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.2.11) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
 
 **Si ya usas el gestor**, vuelve a abrirlo con internet. Después del logo, lee las novedades y pulsa **Actualizar ahora**. Si prefieres esperar, pulsa **Cerrar** y vuelve a **Configuración → Buscar actualizaciones** cuando quieras.
 
 **Primera instalación**. Extrae el ZIP completo en una carpeta local con permisos de escritura. Abre `GESTORPDF - ITALO Simple.exe` y conserva la carpeta `_internal` junto al ejecutable. Encontrarás más instrucciones en `Guia.txt`.
 
-## Novedades de la 1.2.10
+## Novedades de la 1.2.11
+
+| Cambio | Cómo usarlo |
+| --- | --- |
+| Menú lateral | Pulsa **☰** para abrir Configuración sin perder de vista tu lista. Usa la flecha para volver o pulsa fuera del panel para cerrarlo. |
+| Una cara | Selecciona **Impresión → Una cara** para imprimir cada página en una hoja nueva. |
+| Doble cara inteligente | Para leer como un libro, usa el borde largo en vertical y el corto en horizontal. En lotes mixtos, la orientación del frente de cada hoja determina el giro del reverso. |
+| Giro manual | Puedes fijar el borde largo o corto. Una línea roja en el dibujo indica por dónde girar la hoja. |
+| Inicio animado | El lema **Más acciones. Menos clics.** cambia del rojo al blanco durante el inicio. |
+
+El modo inicial respeta la configuración de la impresora. El modo que elijas se recuerda y tiene prioridad sobre el diálogo de Windows, sin cambiar las preferencias del sistema. Si el controlador no lo confirma, el gestor detiene el envío. Prueba primero unas pocas páginas para comprobar la orientación física.
+
+## Versión anterior · 1.2.10
 
 | Cambio | Cómo usarlo |
 | --- | --- |
@@ -20,7 +32,7 @@ Organiza documentos en perfiles reutilizables e imprime un lote en el orden que 
 
 **Aplicar y guardar** modifica el mismo archivo para todos los perfiles que lo usan. Se guarda un respaldo local antes del primer cambio de cada sesión. El editor sigue desactivado por defecto y requiere texto digital compatible.
 
-## Versión anterior · 1.2.9
+## Versión 1.2.9
 
 | Cambio | Cómo usarlo |
 | --- | --- |
@@ -86,6 +98,8 @@ Si mueves archivos entre unidades o Windows no conserva su identificador, puede 
 
 | Área | Mejora | Beneficio |
 | --- | --- | --- |
+| Configuración | Menú lateral por categorías | Ajusta las preferencias sin salir de la lista. |
+| Impresión | Una cara, doble cara inteligente y giro manual | Controla cómo se lee el reverso de cada hoja. |
 | Compartir | Enlace directo de Windows x64 | Comparte el programa sin enviar tus documentos. |
 | Tipografía | Ajuste de alineación y comparación de fuentes | Revisa el resultado sobre la página antes de guardarlo. |
 | Edición | Editor opcional con respaldo local y Deshacer | Corrige texto compatible sin volver a cargar el PDF. |
