@@ -2,12 +2,21 @@
 
 Organiza documentos en perfiles reutilizables e imprime un lote en el orden que elijas. Cada perfil conserva las rutas de los originales, las copias y las páginas elegidas.
 
-**Windows x64 · Versión estable 1.3.0**  
-[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.3.0](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.3.0) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
+**Windows x64 · Versión estable 1.3.1**  
+[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.3.1](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.3.1) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
 
 **Si ya usas el gestor**, vuelve a abrirlo con internet. Después del logo, lee las novedades y pulsa **Actualizar ahora**. Si prefieres esperar, pulsa **Cerrar** y vuelve a **Configuración → Buscar actualizaciones** cuando quieras.
 
 **Primera instalación**. Extrae el ZIP completo en una carpeta local con permisos de escritura. Abre `GESTORPDF - ITALO Simple.exe` y conserva la carpeta `_internal` junto al ejecutable. Encontrarás más instrucciones en `Guia.txt`.
+
+## Novedades de la 1.3.1
+
+| Corrección | Resultado |
+| --- | --- |
+| Inicio de Windows | Se corrige el error de la 1.3.0 que impedía abrir la ventana principal. |
+
+Si la 1.3.0 no abre, cierra el aviso, descarga el ZIP de Windows y usa **Extraer todo** en una carpeta nueva. Abre el ejecutable desde allí. Tus perfiles se conservan en el mismo usuario de Windows.
+
 
 ## Novedades de la 1.3.0
 
