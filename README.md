@@ -2,12 +2,28 @@
 
 Organiza documentos en perfiles reutilizables e imprime un lote en el orden que elijas. Cada perfil conserva las rutas de los originales, las copias y las páginas elegidas.
 
-**Windows x64 · Versión estable 1.2.11**  
-[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.2.11](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.2.11) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
+**Windows x64 · Versión estable 1.3.0**  
+[Descargar ZIP para Windows](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/latest/download/GESTORPDF-ITALO-Simple-Windows-x64.zip) · [Notas de la versión 1.3.0](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases/tag/v1.3.0) · [Todas las versiones](https://github.com/ItaloAndress/GESTORPDF-ITALO-Descargas/releases)
 
 **Si ya usas el gestor**, vuelve a abrirlo con internet. Después del logo, lee las novedades y pulsa **Actualizar ahora**. Si prefieres esperar, pulsa **Cerrar** y vuelve a **Configuración → Buscar actualizaciones** cuando quieras.
 
 **Primera instalación**. Extrae el ZIP completo en una carpeta local con permisos de escritura. Abre `GESTORPDF - ITALO Simple.exe` y conserva la carpeta `_internal` junto al ejecutable. Encontrarás más instrucciones en `Guia.txt`.
+
+## Novedades de la 1.3.0
+
+| Función | Qué puedes hacer |
+| --- | --- |
+| Apariencia | Elige Clásico, Liquid Glass claro u oscuro en ☰ → Apariencia y ajusta los efectos. |
+| Búsqueda | Usa Ctrl+F para buscar por nombre, alias o código. Enter y Mayús+Enter recorren resultados sin cambiar las marcas de impresión. |
+| Organizar páginas | Haz clic derecho en un PDF para reordenar, girar, eliminar, agregar, extraer o dividir páginas. El original se conserva en disco. Revisa los rangos antes de imprimir. |
+| Comparar documentos | Selecciona dos filas con Ctrl+clic y elige Comparar. Revisa las versiones en paralelo y salta entre cambios con F3. La detección es orientativa, especialmente en escaneos o páginas repetidas. |
+| Actualizar documentos | Filtra resultados, elige qué archivo es el nuevo y revisa los perfiles afectados antes de confirmar. |
+| Editor | Desplázate en ambos ejes, ajusta el zoom y usa Ctrl+Z y Ctrl+Y para deshacer y rehacer. |
+| Acciones en grupo | Selecciona filas con Ctrl+clic y abre el menú contextual para marcar, desmarcar, enviar a otro perfil, unir o quitar. |
+| Impresión | Ajusta papel y caras desde la ventana principal y consulta la estimación de hojas. |
+| Word y Excel | Consulta el estado de conversión desde el punto del documento y reintenta si falla. |
+
+Para actualizar, acepta el aviso al iniciar o entra en ☰ → Actualizaciones. Si es tu primera instalación en Windows x64, descarga el ZIP, elige **Extraer todo** y abre el ejecutable junto a su carpeta `_internal`.
 
 ## Novedades de la 1.2.11
 
